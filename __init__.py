@@ -1,5 +1,5 @@
 
-from duckduckgo_search import DDGS
+from ddgs import DDGS
 
 def search_web(query: str, max_results: int = 5):
     '''Searches the web using DuckDuckGo and returns a list of result objects.'''

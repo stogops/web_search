@@ -1,0 +1,7 @@
+pyproject.toml
+./__init__.py
+skillset_web_search.egg-info/PKG-INFO
+skillset_web_search.egg-info/SOURCES.txt
+skillset_web_search.egg-info/dependency_links.txt
+skillset_web_search.egg-info/requires.txt
+skillset_web_search.egg-info/top_level.txt
