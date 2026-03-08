@@ -1,0 +1,14 @@
+
+[build-system]
+requires = ["setuptools", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "skillset-web-search"
+version = "0.1.0"
+description = "Skillset for searching the web via DuckDuckGo"
+dependencies = ["duckduckgo_search"]
+
+[tool.setuptools]
+packages = ["skillsets.web_search"]
+package-dir = {"skillsets.web_search" = "."}
